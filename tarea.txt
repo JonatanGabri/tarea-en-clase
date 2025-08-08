@@ -1,0 +1,4 @@
+ 1. crear una pagina index html
+ 2. agregar los link de bootstrap
+ 3. crear un pequeño sitio con nav - main - footer
+ 4. compartir en clase - github 
